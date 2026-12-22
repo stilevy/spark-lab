@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Spark
+.spark-ivy/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+.aws/
+credentials
+*.pem
+*.key
+
+# macOS
+.DS_Store
+
+# Data
+*.csv
+*.parquet
